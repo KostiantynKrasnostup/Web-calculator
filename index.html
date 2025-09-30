@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <h2>Calculator</h2>
+    <div class="display" id="display">0</div>
+    <div class="buttons">
+      <button class="btn-orange" onclick="clearDisplay()">C</button>
+      <button class="btn-red" onclick="appendOperator('/')">/</button>
+      <button class="btn-red" onclick="appendOperator('*')">x</button>
+      <button class="btn-red" onclick="appendOperator('-')">-</button>
+
+      <button class="btn-blue" onclick="appendNumber('7')">7</button>
+      <button class="btn-blue" onclick="appendNumber('8')">8</button>
+      <button class="btn-blue" onclick="appendNumber('9')">9</button>
+      <button class="btn-red" onclick="appendOperator('+')">+</button>
+
+      <button class="btn-blue" onclick="appendNumber('4')">4</button>
+      <button class="btn-blue" onclick="appendNumber('5')">5</button>
+      <button class="btn-blue" onclick="appendNumber('6')">6</button>
+      <button class="btn-green" onclick="calculate()">=</button>
+
+      <button class="btn-blue" onclick="appendNumber('1')">1</button>
+      <button class="btn-blue" onclick="appendNumber('2')">2</button>
+      <button class="btn-blue" onclick="appendNumber('3')">3</button>
+
+      <button class="btn-blue" style="grid-column: span 2;" onclick="appendNumber('0')">0</button>
+      <button class="btn-dark" onclick="appendNumber('.')">.</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
